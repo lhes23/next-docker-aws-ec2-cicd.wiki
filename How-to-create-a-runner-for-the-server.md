@@ -1,4 +1,3 @@
-## Create a Runner for the server
 1. Go to the repository settings
 2. On the Sidebar -> Actions -> Runner
 3. New Self hosted runner
