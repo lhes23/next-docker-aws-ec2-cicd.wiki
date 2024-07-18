@@ -1,5 +1,3 @@
-# Welcome to the next-docker-aws-ec2-cicd wiki!
-
 ## Create a Runner for the server
 1. Go to the repository settings
 2. On the Sidebar -> Actions -> Runner
