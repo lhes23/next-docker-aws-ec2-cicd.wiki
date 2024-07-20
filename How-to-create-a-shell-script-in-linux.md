@@ -12,10 +12,12 @@
 
 4. Add the commands
 
-`#!/bin/sh
+```
+#!/bin/sh
 cd /var/www/hosts/ippeistagingsite.com/httpdocs
 git checkout staging
-git pull`
+git pull
+```
 
 5. Save and exit
 
