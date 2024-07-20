@@ -2,7 +2,7 @@
 
 `touch script.sh`
 
-2. Change permission
+2. Change permission and make the file executable
 
 `chmod +x script.sh`
 
